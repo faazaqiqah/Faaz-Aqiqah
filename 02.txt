@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faaz-aqiqah.pages.dev/sitemap.xml
